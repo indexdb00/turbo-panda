@@ -1,0 +1,1 @@
+import {AccountPage} from "@/components/portal-pages";import {PortalShell} from "@/components/portal-shell";import "../portal.css";export default function Page(){return <PortalShell><AccountPage/></PortalShell>}
