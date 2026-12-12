@@ -1,34 +1,25 @@
 # Turbo Panda
 
-Plataforma de infraestrutura digital para reunir hospedagem web, VPS, domínios e automações em uma experiência única.
+Landing page em Next.js para a plataforma de infraestrutura digital Turbo Panda.
 
 ## Stack
-- Next.js 14 (App Router) + React + TypeScript
+- Next.js 15 / React 19 / TypeScript
 - Tailwind CSS
-- Lucide icons
+- Lucide React
 
-## Desenvolvimento
+## Rodar localmente
 ```bash
 npm install
 npm run dev
 ```
 
-## O que já está implementado
+## Incluído
 - Landing page responsiva em português.
-- Identidade visual monocromática premium, com mascote panda construído em CSS.
-- Navegação adaptada para desktop e mobile.
-- Popover de login, FAQ expansível e seções de serviços e planos.
-- Prévia ilustrativa do painel do cliente.
-- Componentes e estilos preparados para evolução da plataforma.
-
-## Importante: integrações ainda não ativadas
-O login atual é apenas uma interface visual. Ainda precisam ser implementados e configurados: autenticação real, banco de dados, checkout e pagamentos, provisionamento de hospedagem/VPS, registro e gestão de domínios, instâncias n8n e atendimento. Os preços e estados exibidos na prévia são demonstrativos.
-
-As integrações com Hetzner, Contabo, OVH e registradores devem usar APIs oficiais e credenciais armazenadas exclusivamente no servidor. Não colocar chaves secretas no frontend.
+- Identidade visual monocromática premium e mascote panda.
+- Navegação responsiva e login demonstrativo em popover.
+- Seções de Web Hosting, VPS, Domínios e n8n.
+- Apresentação ilustrativa do painel, planos e FAQ.
+- Metadados e favicon.
 
 ## Próximas etapas
-1. Configurar projeto e variáveis de ambiente na Vercel.
-2. Definir banco de dados e autenticação com controle de acesso.
-3. Criar painel do cliente e painel administrativo conectados ao banco.
-4. Integrar gateway de pagamento e webhooks idempotentes.
-5. Implementar adaptadores de provisionamento por fornecedor, com logs e auditoria.
+Autenticação real, banco de dados, pagamentos e provisionamento exigem backend e credenciais. Integrações com Hetzner, Contabo, OVH e registradores devem usar APIs oficiais e segredos somente no servidor. Nenhuma integração é considerada ativa até ser configurada e testada.
