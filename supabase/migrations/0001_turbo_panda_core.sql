@@ -82,3 +82,10 @@ create table if not exists public.admin_audit_logs (
 );
 alter table public.admin_audit_logs enable row level security;
 -- Escrita e leitura administrativa exclusivamente via endpoints protegidos no servidor.
+
+insert into public.service_catalog (slug,name,description,is_active) values
+ ('hosting','Hospedagem web','Hospedagem de sites e aplicações',true),
+ ('vps','Servidores VPS','Servidores virtuais com recursos dedicados',true),
+ ('domains','Domínios','Registro e gerenciamento de domínios',true),
+ ('automations','n8n & Automações','Instâncias e fluxos de automação',true)
+on conflict (slug) do update set name=excluded.name, description=excluded.description;
