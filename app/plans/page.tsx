@@ -1,0 +1,1 @@
+import {PlansPage} from "@/components/portal-pages";import {PortalShell} from "@/components/portal-shell";import "../../app/portal.css";export default function Page(){return <PortalShell><PlansPage/></PortalShell>}
