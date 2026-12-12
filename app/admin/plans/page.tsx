@@ -1,1 +1,1 @@
-import {AdminListPage} from "@/components/portal-pages";export default function Page(){return <AdminListPage type="plans"/>}
+import {PageHeading} from "@/components/portal-pages";import {AdminPlans} from "@/components/admin-plans";export default function Page(){return <><PageHeading kicker="ADMIN / CATÁLOGO" title="Planos e preços." desc="Cadastre preços, custos, margens e publique os planos para seus clientes."/><AdminPlans/></>}
