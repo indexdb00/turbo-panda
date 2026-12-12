@@ -1,0 +1,1 @@
+import "../../app/portal.css";import {PortalShell} from "@/components/portal-shell";import {AdminGuard} from "@/components/admin-guard";export default function Layout({children}:{children:React.ReactNode}){return <AdminGuard><PortalShell adminMode>{children}</PortalShell></AdminGuard>}
