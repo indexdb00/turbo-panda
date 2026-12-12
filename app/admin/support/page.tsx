@@ -1,1 +1,1 @@
-import {AdminListPage} from "@/components/portal-pages";export default function Page(){return <AdminListPage type="support"/>}
+import {PageHeading} from "@/components/portal-pages";import {AdminSupport} from "@/components/admin-support";export default function Page(){return <><PageHeading kicker="ADMIN / SUPORTE" title="Central de atendimento." desc="Acompanhe os chamados dos clientes e atualize o status de cada solicitação."/><AdminSupport/></>}
