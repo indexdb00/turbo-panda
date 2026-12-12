@@ -34,9 +34,10 @@ export async function middleware(req: NextRequest) {
         if (renewed.ok) {
           const data = await renewed.json();
           if (typeof data.access_token === "string" && data.access_token.length > 0) {
-            token = data.access_token;
+            const accessToken: string = data.access_token;
+            token = accessToken;
             response = NextResponse.next();
-            response.cookies.set("tp_session", token, {
+            response.cookies.set("tp_session", accessToken, {
               httpOnly: true,
               secure: process.env.NODE_ENV === "production",
               sameSite: "lax",
