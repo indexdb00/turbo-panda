@@ -1,0 +1,1 @@
+import {PageHeading} from "@/components/portal-pages";import {IntegrationsManager} from "@/components/integrations-manager";export default function Page(){return <><PageHeading kicker="ADMIN / CONEXÕES" title="Central de integrações." desc="Cadastre e proteja as credenciais dos fornecedores de infraestrutura, pagamentos e comunicação."/><IntegrationsManager/></>}
