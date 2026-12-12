@@ -69,3 +69,11 @@
  .primaryBtn,.secondaryBtn{min-height:46px;padding:0 17px;font-size:12px}
 }
 @media(prefers-reduced-motion:no-preference){.portalSide nav a,.serviceTile,.statCard,.panelCard{transition:background .2s ease,border-color .2s ease,transform .2s ease}.serviceTile:hover{transform:translateY(-2px);border-color:#a78bfa55}}
+
+.pandaHeroImage{position:relative;z-index:2;width:min(100%,570px);height:100%;object-fit:contain;filter:drop-shadow(0 28px 45px #0009)}
+.art .panda-big{display:none}
+.landingServiceArt{position:absolute;right:12px;top:67px;width:100px;height:76px;object-fit:contain;opacity:.72;pointer-events:none}
+.card{isolation:isolate}.card>*{position:relative;z-index:1}.card .landingServiceArt{z-index:0}
+.serviceVisual{position:absolute;right:12px;top:10px;width:94px;height:72px;object-fit:contain;opacity:.88;pointer-events:none}
+.serviceTile{isolation:isolate}.serviceTile .serviceVisual{z-index:0}
+@media(max-width:700px){.pandaHeroImage{width:100%;height:100%;object-fit:contain}.landingServiceArt{width:84px;height:66px;right:8px;top:62px}.serviceVisual{width:82px;height:64px;right:8px;top:8px}.serviceTile h3,.serviceTile p{max-width:calc(100% - 70px)}}
