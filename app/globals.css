@@ -4,3 +4,68 @@
 @media(max-width:700px){header{height:66px;padding:0 20px}.brand{font-size:14px}.brand small{font-size:6px}.actions{gap:14px}.desktop{display:none}.hamb{display:block}header>nav{display:none;position:absolute;top:65px;left:0;right:0;padding:22px;background:#111;border-bottom:1px solid #333;flex-direction:column;align-items:flex-start;gap:20px}header>nav.show{display:flex}.hero{padding:78px 23px 90px;min-height:740px}.hero h1{font-size:47px;letter-spacing:-2.5px}.copy>p{font-size:12px}.trust{font-size:8px;flex-wrap:wrap;margin-top:30px}.art{width:100%;height:300px;top:auto;bottom:45px;right:0;opacity:.35;transform:scale(.75)}.herofoot{left:23px;right:23px;font-size:7px}.herofoot span:nth-child(2){display:none}.intro,.faq{padding:75px 23px;grid-template-columns:1fr;gap:20px}.intro h2,.sectionhead h2,.feature h2,.faq h2{font-size:41px}.stats{gap:22px;margin-top:25px}.stats b{font-size:21px}.services,.plans,.feature{padding:75px 23px}.sectionhead{display:block;margin-bottom:28px}.sectionhead>p{margin-top:15px}.cards{grid-template-columns:1fr}.card{min-height:330px}.feature{grid-template-columns:1fr}.dash{padding:14px}.dashcards{grid-template-columns:1fr}.dashcards>div{display:grid;grid-template-columns:1fr auto}.dashcards b{grid-column:2;grid-row:1/3;margin:auto}.planbox{grid-template-columns:1fr;padding:24px;gap:25px}.planbox h3{font-size:28px}.cta{padding:75px 20px}.cta h2{font-size:42px;letter-spacing:-2px}.sitefoot{padding:32px 23px 18px}.sitefoot>div{display:block}.sitefoot>div>p{margin:16px 0}.sitefoot nav{flex-wrap:wrap;gap:18px}.loginbox{left:12px;right:12px;width:auto;top:60px}}
 
 .pandaVoxel{position:relative;display:inline-block;flex:none;image-rendering:pixelated}.pandaVoxel:before{content:'';position:absolute;inset:28% 12% 4%;background:#eee;border:3px solid #090909;clip-path:polygon(15% 0,85% 0,100% 22%,94% 78%,75% 100%,25% 100%,6% 78%,0 22%)}.voxel-ear{position:absolute;top:4%;width:34%;height:34%;background:#080808;border:3px solid #eee;outline:2px solid #080808}.voxel-ear.left{left:3%;transform:rotate(-15deg)}.voxel-ear.right{right:3%;transform:rotate(15deg)}.voxel-face{position:absolute;inset:31% 18% 17%;background:#eee;clip-path:polygon(12% 0,88% 0,100% 28%,88% 85%,50% 100%,12% 85%,0 28%)}.voxel-face b,.voxel-face em{position:absolute;top:25%;width:22%;height:33%;background:#080808;clip-path:polygon(20% 0,100% 12%,85% 100%,0 75%)}.voxel-face b{left:17%}.voxel-face em{right:17%;transform:scaleX(-1)}.voxel-face strong{position:absolute;left:43%;top:63%;width:15%;height:10%;background:#080808;clip-path:polygon(0 0,100% 0,50% 100%)}.voxel-muzzle{position:absolute;left:43%;top:66%;width:14%;height:9%;background:#080808;border-radius:0 0 50% 50%}
+
+
+/* Turbo Panda portal */
+.portal{min-height:100vh;background:#08090d;color:#f5f5f7;display:flex}
+.portalSide{width:254px;flex:none;position:fixed;inset:0 auto 0 0;z-index:40;padding:24px 16px;background:linear-gradient(180deg,#11131aee,#090a0fee);border-right:1px solid #ffffff12;display:flex;flex-direction:column;backdrop-filter:blur(24px)}
+.portalBrand{display:flex;align-items:center;gap:12px;padding:5px 8px 27px;font:800 14px Manrope;letter-spacing:.4px}
+.portalBrand b{color:#a78bfa}.portalBrand small{display:block;margin-top:4px;color:#777b8a;font:700 8px 'DM Sans';letter-spacing:1.6px}
+.portalLabel{padding:17px 10px 9px;color:#666b7b;font-size:9px;font-weight:700;letter-spacing:1.5px}
+.portalSide nav{display:flex;flex-direction:column;gap:5px;overflow-y:auto;scrollbar-width:thin}
+.portalSide nav a{min-height:44px;padding:0 12px;display:flex;align-items:center;gap:12px;border:1px solid transparent;border-radius:12px;color:#999eae;font-size:12px;font-weight:600;transition:.2s}
+.portalSide nav a:hover{background:#ffffff09;color:#fff}
+.portalSide nav a.active{background:linear-gradient(100deg,#8b5cf626,#8b5cf60b);border-color:#a78bfa35;color:#fff;box-shadow:inset 3px 0 #a78bfa}
+.portalSide nav a.active svg{color:#c4b5fd}
+.portalSide nav a span{flex:1}
+.sideBottom{margin-top:auto;padding-top:18px}
+.sideStatus{padding:12px 10px;color:#85899a;font-size:10px}.sideStatus i,.onlinePill i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#8bdbb0;box-shadow:0 0 12px #8bdbb080;margin-right:7px}
+.sideBottom button{width:100%;display:flex;align-items:center;gap:10px;padding:13px 11px;background:#ffffff08;border:1px solid #ffffff12;border-radius:11px;color:#bbb;font-size:11px}
+.portalMain{min-width:0;width:calc(100% - 254px);margin-left:254px}
+.portalTop{height:78px;padding:0 34px;display:flex;align-items:center;gap:15px;position:sticky;top:0;z-index:30;background:#0b0c11e8;border-bottom:1px solid #ffffff10;backdrop-filter:blur(24px)}
+.portalTop>div:nth-child(2){display:flex;flex-direction:column;gap:5px}.portalTop small{font-size:8px;letter-spacing:1.4px;color:#777d8d}.portalTop b{font:700 14px Manrope}
+.portalMenu{display:none;background:none;border:0;color:white}.topRight{margin-left:auto;display:flex;align-items:center;gap:16px}.onlinePill{font-size:10px;color:#a4a9b8}.avatar{width:35px;height:35px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#a78bfa,#4c1d95);font-size:10px;font-weight:800;color:white}
+.portalContent{max-width:1500px;margin:0 auto;padding:34px}
+.pageHeading{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;margin-bottom:26px}
+.pageHeading small,.panelCard>small{font-size:9px;letter-spacing:1.5px;color:#9297a7;font-weight:700}
+.pageHeading h1{font:800 clamp(27px,3vw,38px)/1.15 Manrope;letter-spacing:-1.4px;margin:10px 0 8px}
+.pageHeading p,.panelCard>p{font-size:13px;line-height:1.7;color:#9297a7;margin:0;max-width:680px}
+.statGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:16px}
+.statCard,.panelCard,.serviceTile{background:linear-gradient(145deg,#171923ed,#10121aee);border:1px solid #ffffff12;border-radius:18px;box-shadow:0 12px 34px #0002}
+.statCard{padding:19px;min-width:0}.statCard small{display:block;color:#858b9d;font-size:9px;letter-spacing:1px;font-weight:700}.statCard strong{display:block;margin:12px 0 5px;font:800 27px Manrope;letter-spacing:-1px}.statCard span{font-size:10px;color:#777e90}
+.contentGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;margin-top:14px}.panelCard{padding:23px;min-width:0}.panelCard h2{font:700 18px Manrope;letter-spacing:-.4px;margin:13px 0}.panelCard>p{font-size:12px;margin:8px 0 15px}
+.serviceGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:18px}
+.serviceTile{padding:18px;position:relative;overflow:hidden;min-width:0}.tileIcon{width:43px;height:43px;display:grid;place-items:center;border:1px solid #a78bfa35;background:#8b5cf61c;border-radius:13px;color:#c4b5fd}.serviceTile h3{font:700 15px Manrope;margin:15px 0 7px}.serviceTile p{font-size:11px;line-height:1.65;color:#9297a7;min-height:48px}.serviceTile>a,.quickLinks a{display:flex;align-items:center;gap:8px;color:#c4b5fd;font-size:11px;font-weight:700}.serviceTile>a{margin-top:14px}
+.quickLinks{display:grid;gap:8px;margin-top:16px}.quickLinks a{padding:13px;border:1px solid #ffffff12;background:#ffffff06;border-radius:12px;color:#b8bdca}.quickLinks a span{flex:1}.quickLinks a svg:first-child{color:#b9a4ff}
+.listRow{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid #ffffff0d;color:#b7bdcb;font-size:11px}.listRow svg{color:#a78bfa;flex:none}.noteBox{padding:14px;border:1px solid #a78bfa2e;background:#8b5cf612;border-radius:12px;color:#b9b4ca;font-size:11px;line-height:1.7}
+.emptyState{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px;color:#8f95a5}.emptyState>svg{color:#a78bfa}.emptyState h3{font:700 15px Manrope;color:#e8e9ef;margin:13px 0 5px}.emptyState p{font-size:11px;line-height:1.7;max-width:420px;margin:4px auto 14px}
+.primaryBtn,.secondaryBtn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:43px;padding:0 16px;border:0;border-radius:12px;background:linear-gradient(110deg,#a78bfa,#7c3aed);color:white;font-size:11px;font-weight:800;box-shadow:0 8px 24px #7c3aed30}
+.secondaryBtn{background:#ffffff12;border:1px solid #ffffff20;color:#eee;box-shadow:none}
+.tagPill{display:inline-block;margin:12px 0 0;padding:5px 8px;border:1px solid #ffffff17;border-radius:99px;color:#a8aabb;font-size:8px;letter-spacing:1px}
+.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:18px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:10px;color:#aeb3c1}.field input,.field select,.field textarea{width:100%;min-width:0;padding:12px 13px;background:#0b0d13;border:1px solid #ffffff19;border-radius:11px;color:#f3f3f7;font-size:12px;outline:none}.field textarea{min-height:120px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:#a78bfa}.fullSpan{grid-column:1/-1}
+@media(max-width:900px){.portalSide{width:220px}.portalMain{width:calc(100% - 220px);margin-left:220px}.portalContent{padding:25px}.statGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.contentGrid{grid-template-columns:1fr}}
+@media(max-width:680px){
+ .portal{display:block;padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+ .portalSide{position:fixed;inset:auto 10px calc(9px + env(safe-area-inset-bottom));width:auto;height:auto;max-height:90px;padding:8px 9px 7px;border:1px solid #ffffff24;border-radius:23px;background:linear-gradient(135deg,#242431d9,#101018d9);box-shadow:0 14px 42px #0009,inset 0 1px #ffffff22;backdrop-filter:blur(28px) saturate(180%);-webkit-backdrop-filter:blur(28px) saturate(180%);display:block;overflow:hidden}
+ .portalBrand,.portalLabel,.sideBottom{display:none}
+ .portalSide nav{height:100%;display:flex;flex-direction:row;align-items:stretch;gap:4px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain}
+ .portalSide nav::-webkit-scrollbar{display:none}
+ .portalSide nav a{flex:0 0 68px;min-width:68px;min-height:68px;padding:7px 4px 5px;display:flex;flex-direction:column;justify-content:center;gap:5px;border-radius:15px;text-align:center;font-size:9px;color:#aeb2c0;white-space:nowrap}
+ .portalSide nav a svg{width:19px;height:19px}
+ .portalSide nav a span{flex:none;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+ .portalSide nav a.active{background:#a78bfa25;border:1px solid #c4b5fd45;box-shadow:inset 0 1px #ffffff19;color:#fff}
+ .portalSide nav a.active svg{color:#d7c9ff}
+ .portalMain{width:100%;margin:0}
+ .portalTop{height:68px;padding:0 17px;background:#101117c9;border-bottom:1px solid #ffffff12;backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
+ .portalTop b{font-size:13px}.portalTop small{font-size:7px}.portalMenu{display:none}.topRight{gap:9px}.onlinePill{font-size:0}.onlinePill i{width:8px;height:8px;margin:0}.avatar{width:36px;height:36px}
+ .portalContent{padding:22px 15px 26px}
+ .pageHeading{display:block;margin-bottom:19px}.pageHeading h1{font-size:29px;letter-spacing:-1px;margin:8px 0}.pageHeading p{font-size:13px;line-height:1.6}.pageHeading>.primaryBtn{margin-top:14px}
+ .statGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:10px}.statCard{padding:15px 13px;border-radius:16px}.statCard small{font-size:8px;line-height:1.4}.statCard strong{font-size:24px;margin:10px 0 4px}.statCard span{font-size:10px;line-height:1.45}
+ .contentGrid{grid-template-columns:1fr;gap:10px;margin-top:10px}.panelCard{padding:18px 16px;border-radius:17px}.panelCard h2{font-size:17px;margin:11px 0}.panelCard>p{font-size:12px}
+ .serviceGrid{grid-template-columns:1fr;gap:9px;margin-top:14px}.serviceTile{padding:17px;border-radius:16px}.serviceTile h3{font-size:16px}.serviceTile p{font-size:12px;min-height:0}.serviceTile>a{font-size:12px}
+ .tileIcon{width:46px;height:46px}.quickLinks a{padding:14px;font-size:12px}.listRow{font-size:12px;line-height:1.5;align-items:flex-start}.noteBox{font-size:12px}
+ .emptyState{min-height:175px;padding:20px 10px}.emptyState p{font-size:12px}
+ .formGrid{grid-template-columns:1fr;gap:12px}.field label{font-size:11px}.field input,.field select,.field textarea{padding:14px;font-size:14px}.fullSpan{grid-column:auto}
+ .primaryBtn,.secondaryBtn{min-height:46px;padding:0 17px;font-size:12px}
+}
+@media(prefers-reduced-motion:no-preference){.portalSide nav a,.serviceTile,.statCard,.panelCard{transition:background .2s ease,border-color .2s ease,transform .2s ease}.serviceTile:hover{transform:translateY(-2px);border-color:#a78bfa55}}
